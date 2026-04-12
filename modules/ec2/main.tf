@@ -3,5 +3,5 @@ resource "aws_instance" "awesome-ec2" {
 	key_name = var.key_name
 	instance_type = var.instance_type
 	
-	vpc_security_group_ids = [ aws_security_group.awesome-sg.id ]
+	security_groups = [ "default" ]
 }
